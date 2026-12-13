@@ -19,3 +19,16 @@ If you copy the iframe code to your website, the embedded dataset would appear l
 <iframe src="https://jmagunia.com/iframe/r-dataset-package-zelig-kmenta.html" width="100%" height="100%" style="border:0px"></iframe>
 
 You can do this for any of the <a href="/datasets.html">datasets</a> found on this site.
+
+The most basic example of an HTML page you can create with this feature can be found this <a href="/vis/dataset-iframe.html">dataset iframe page</a>
+{% highlight xml %}
+<html>
+<head>
+<title>Jay's Sample iframe Dataset that can be embedded in any HTML page</title>
+</head>
+<body>
+<iframe src="https://jmagunia.com/iframe/airline-safety.html" width="100%" height="100%" style="border:0px"></iframe>
+<!-- Add notorious tracking data here -->
+</body>
+</html>
+{% endhighlight %}
