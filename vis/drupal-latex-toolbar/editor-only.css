@@ -1,0 +1,52 @@
+/* Show only the Body textarea (CodeMirror) and the LaTeX Toolbar. */
+
+/* Admin navigation, top bar and sticky header */
+.admin-toolbar,
+.admin-toolbar-control-bar,
+.admin-toolbar-overlay,
+.top-bar,
+header.region,
+.content-header,
+#block-default-admin-page-title,
+.region-highlighted,
+
+/* Form fields other than Body */
+.field--name-title,
+.field--name-langcode,
+.field--name-path,
+
+/* Right sidebar */
+#default_admin_sidebar,
+.layout-region--secondary,
+.meta-sidebar__trigger,
+.meta-sidebar__overlay,
+
+/* Save and Delete buttons */
+.layout-region-node-footer,
+#edit-actions,
+.form-actions {
+  display: none !important;
+}
+
+/* Remove space reserved for the hidden admin toolbar and top bar */
+html, body {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.page-wrapper, .dialog-off-canvas-main-canvas, main.page-content, .layout-container {
+  margin: 0 !important;
+  padding-inline: 0 !important;
+}
+.layout-node-form, .layout-region--main {
+  display: block !important;
+  max-width: none !important;
+  width: auto !important;
+  margin: 0 !important;
+}
+.layout-region--main > .layout-region__content,
+.layout-region-node-main {
+  padding: 1rem !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+  border: 0 !important;
+}

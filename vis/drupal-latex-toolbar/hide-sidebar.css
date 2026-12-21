@@ -1,0 +1,7 @@
+/* Hide the right sidebar (meta panel) on the node edit page. */
+#default_admin_sidebar,
+.layout-region--secondary,
+.meta-sidebar__trigger,
+.meta-sidebar__overlay {
+  display: none !important;
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   width="13.72"
+   height="15.95"
+   viewBox="0 0 13.72 15.946667"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs />
+  <g>
+    <path
+       d="M 2.5428025,2.49568 V 2.0972425 H 1.5701462 V -7.0785387 H 2.5428025 V -7.4769762 H 1.1717087 V 2.49568 Z m 4.5585937,-9.9726562 h -1.359375 v 0.3984375 H 6.7029587 V 2.0972425 H 5.7420212 V 2.49568 h 1.359375 z m 0,0"
+       style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       transform="matrix(1.3333333,0,0,1.3333333,1.3283467,11.297427)" />
+  </g>
+</svg>
